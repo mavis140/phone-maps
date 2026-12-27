@@ -1,0 +1,7 @@
+name = "Maps"
+version = "0.3.2"
+author = "mavis140"
+description = "The title's own 2D map as an app on the in-title phone: icons, waypoint, route with the next turn, and only what you have discovered. Turns with the phone."
+library = "libphone_maps.so"
+abi = "1.9"
+enabled = false

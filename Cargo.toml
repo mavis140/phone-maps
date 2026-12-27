@@ -1,0 +1,29 @@
+# Maps: a native Linux mod (ABI v1) for PengVIn.
+[package]
+name = "phone-maps"
+version = "0.3.2"
+edition = "2024"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+pengvin-mod = { path = "sdk/pengvin-mod" }
+
+[lints]
+workspace = true
+
+[workspace]
+resolver = "3"
+members = ["sdk/pengvin-mod"]
+
+[workspace.package]
+version = "0.2.3"
+edition = "2024"
+publish = false
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+unused_must_use = "deny"
